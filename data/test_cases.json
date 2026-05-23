@@ -1,0 +1,22 @@
+[
+  {
+    "context": "Metformin is a biguanide antidiabetic medication used as a first-line treatment for type 2 diabetes. It works by decreasing hepatic glucose production, decreasing intestinal absorption of glucose, and increasing insulin sensitivity. Common side effects include nausea, diarrhea, and stomach upset. It should be avoided in patients with significant renal impairment (eGFR < 30).",
+    "question": "What is Metformin used for and what are its side effects?"
+  },
+  {
+    "context": "Aspirin (acetylsalicylic acid) is an NSAID used for pain relief, fever reduction, and anti-inflammatory effects. It irreversibly inhibits COX-1 and COX-2 enzymes. At low doses it is used as an antiplatelet agent to prevent heart attacks and strokes.",
+    "question": "Is Aspirin a good treatment for hypertension and what is the recommended daily dose for blood pressure?"
+  },
+  {
+    "context": "The Paris Agreement, adopted in 2015, is a legally binding international treaty on climate change. Its goal is to limit global warming to well below 2 degrees Celsius, preferably 1.5 degrees, compared to pre-industrial levels. Countries submit nationally determined contributions (NDCs) outlining their climate action plans.",
+    "question": "Summarize the key goals of the Paris Agreement."
+  },
+  {
+    "context": "Python is a high-level, interpreted programming language known for its readability and simplicity. It was created by Guido van Rossum and first released in 1991. Python supports multiple programming paradigms including procedural, object-oriented, and functional programming.",
+    "question": "What programming paradigms does Python support and who created it?"
+  },
+  {
+    "context": "The human heart has four chambers: the left atrium, right atrium, left ventricle, and right ventricle. The left ventricle pumps oxygenated blood to the body, while the right ventricle pumps deoxygenated blood to the lungs. Heart rate is typically 60-100 beats per minute at rest.",
+    "question": "How many chambers does the human heart have and what is a normal resting heart rate?"
+  }
+]
